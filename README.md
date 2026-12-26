@@ -1,78 +1,39 @@
-# 👋 Hey, I'm Atharva Vijay Sawarkar
+<img src="./orbit.svg" width="100%" alt="Atharva Sawarkar · Co-Founder at E-Sccholar · Pune, India">
 
-### 🛡️ AIML Student | Cybersecurity & AI Enthusiast | EdTech Solutions Builder | Co-Founder @ E-Sccholar
+<p align="center">
+  <a href="https://esccholar.in"><strong>E-Sccholar ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/atharva-sawarkar-b94129424/">LinkedIn ↗</a> &nbsp; · &nbsp;
+  <a href="https://github.com/athu-cyx?tab=repositories">Repositories ↗</a>
+</p>
 
-I'm an AIML Diploma student passionate about **Cybersecurity, Artificial Intelligence, Machine Learning, Software Engineering and EdTech solutions**.
+I'm **Atharva Vijay Sawarkar**, an AI and machine learning student at RIT Polytechnic in Pune. I build software for teachers and explore how machine learning can help people investigate security alerts and choose what to learn next.
 
-I enjoy building practical technology products that combine **AI + Security + Automation + Education Technology** to solve real-world problems.
+## Building E-Sccholar
 
-> 🚀 Building **SentinelX — AI-Powered Enterprise Threat Detection & Response Platform**
->
-> 🎓 Co-building **E-Sccholar — Digital EdTech & Academy Management Solutions**
+At [E-Sccholar](https://esccholar.in), I co-build tools for the work that happens before and after class. Teachers can generate question papers, run online tests and review results. Academy teams can manage attendance, fees and course sales in the same platform.
+
+## Selected projects
+
+### [SentinelX](https://github.com/athu-cyx/sentinelx) &nbsp; / &nbsp; Security monitoring
+
+Which events deserve a closer look? SentinelX combines detection rules with a Random Forest model to score risk from **0 to 100**. It groups suspicious activity into incidents for investigation. The project uses a 200-tree model and a dataset of **1,000 synthetic records**.
+
+### [EduPro Intelligence](https://github.com/athu-cyx/EduPro-Intelligence) &nbsp; / &nbsp; Course recommendations
+
+I built nine behavioral features from **10,000 transactions across 3,000 learners**. The recommender combines course content, cluster popularity, similar learners and ratings. On 791 learners, it achieved a **20.10% hit rate at five** against a 19.85% baseline.
+
+### [Nassau Intelligence](https://github.com/athu-cyx/Nassau-Intelligence) &nbsp; / &nbsp; Financial analytics
+
+Which products bring in revenue but leave little profit? I analyzed **10,194 records** and built a dashboard that lets managers compare product margins and investigate pricing and sourcing decisions.
+
+[Explore the live dashboard ↗](https://candy-financial-analytics.streamlit.app/)
+
+## Tools I use
+
+**Data & ML** &nbsp; `Python` `pandas` `NumPy` `scikit-learn` `SciPy`  
+**Dashboards** &nbsp; `Streamlit` `Plotly` `Matplotlib`  
+**Web & mobile** &nbsp; `React` `TypeScript` `Flutter`
 
 ---
-## 🎓 E-Sccholar — EdTech Solutions
 
-Co-building **E-Sccholar**, a digital **Academy Management & EdTech platform** designed to help educational institutes manage their academic and administrative operations.
-
-### 🚀 Solutions
-
-- 👨‍🎓 Student Management
-- 📅 Attendance Management
-- 💰 Fees Management
-- 📝 Exams & Assessments
-- 📊 Reports & Analytics
-- 👨‍👩‍👧 Parent Communication
-- 🧪 Online Test Series
-- 🤖 AI-powered educational tools
-- 📚 Question Paper Generation
-- 🏫 Academy Management
-
-> **Helping educational institutes move from manual processes to smarter digital management.**
-
----
-## 🛡️ SentinelX — AI-Powered Cybersecurity
-
-**SentinelX** is an API-based cybersecurity monitoring platform designed to automatically collect security events from integrated websites and applications.
-
-It uses **Rule-based Detection + Machine Learning + AI** to identify suspicious activity, calculate risk, generate incidents, and assist security teams with investigation.
-
-### 🔥 Key Features
-
-- 🔌 API-based security event collection
-- 🔍 Rule-based threat detection
-- 🤖 Machine Learning anomaly detection
-- 📊 0–100 risk scoring
-- 🚨 Threat severity classification
-- 📝 Automatic incident generation
-- 📧 Automatic security notifications
-- 🛡️ Controlled automated security response
-- 🧠 AI Security Copilot
-- 📈 Security monitoring dashboard
-
-### 🔄 Security Flow
-
-```text
-Company Website / Application
-             ↓
-      Automatic Security Event
-             ↓
-        SentinelX API
-             ↓
-        Event Database
-             ↓
-      Detection Engine
-        ↙           ↘
-     Rules           ML
-        ↘           ↙
-        Risk Scoring
-             ↓
-       Threat Detected
-             ↓
-      Incident Created
-             ↓
-     Automatic Alert
-             ↓
-     AI Security Copilot
-             ↓
- Investigation & Response
+Interested in education technology or applied ML? [Let's connect on LinkedIn ↗](https://www.linkedin.com/in/atharva-sawarkar-b94129424/)
