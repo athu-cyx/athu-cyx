@@ -8,9 +8,9 @@
 
 I'm **Atharva Vijay Sawarkar**, an AI and machine learning student at RIT Polytechnic in Pune. I build software for teachers and explore how machine learning can help people investigate security alerts and choose what to learn next.
 
-## Building E-Sccholar
+## E-Sccholar · Academy management platform
 
-At [E-Sccholar](https://esccholar.in), I co-build tools for the work that happens before and after class. Teachers can generate question papers, run online tests and review results. Academy teams can manage attendance, fees and course sales in the same platform.
+As co-founder, I helped build and launch [E-Sccholar](https://esccholar.in). Teachers can generate question papers, run online test series and review results. Academy teams can track attendance, manage fees and sell courses from the same platform.
 
 ## Selected projects
 
